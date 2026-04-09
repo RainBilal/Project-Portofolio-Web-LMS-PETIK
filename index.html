@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Siswa | Praktikum RPL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Siswa<span>RPL</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Profil</a></li>
+                <li><a href="#skills">Skill</a></li>
+                <li><a href="#portfolio">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Halo, Saya <span>Daffiansyah Rain Bilal</span></h1>
+            <p>Siswa Kelas XI RPL yang bersemangat dalam pengembangan web.</p>
+            <a href="#about" class="btn">Kenali Saya Lebih Dalam</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title">Profil Diri</h2>
+        <div class="about-content">
+
+            <div class="about-image">
+                <img src="foto-profil.jpg" alt="Foto Daffiansyah Rain Bilal">
+            </div>
+
+            <div class="about-text">
+                <p>
+                    Halo! Nama saya <strong>Daffiansyah Rain Bilal</strong>. Saya adalah seorang siswa dari
+                    <strong>SMK Wikrama Bogor</strong> yang sedang mendalami jurusan
+                    <strong>PPLG (Pengembangan Perangkat Lunak dan GIM)</strong>.
+                </p>
+                <p>
+                    Saya memiliki ketertarikan besar dalam dunia pemrograman dan pengembangan aplikasi.
+                    Melalui pendidikan di Wikrama, saya dilatih untuk memiliki etos kerja yang tinggi,
+                    kedisiplinan, dan kemampuan teknis yang relevan dengan kebutuhan industri saat ini.
+                </p>
+
+                <h3>Riwayat Pendidikan</h3>
+                <ul class="education-list">
+                    <li>
+                        <strong>SMK Wikrama Bogor</strong>
+                        <br>Pengembangan Perangkat Lunak dan GIM (2024 - Sekarang)
+                    </li>
+                    <li>
+                        <strong>SMP [Nama SMP Kamu]</strong>
+                        <br>(Tahun Kelulusan)
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Keahlian</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Hard Skills</h3>
+                    p>HTML5, CSS3, JavaScript, Dasar Database PHP/MySQL.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Soft Skills</h3>
+                    <p>Kerja Tim, Problem Solving, Komunikasi, Manajemen Waktu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="container">
+        <h2 class="section-title">Proyek Saya</h2>
+        <div class="portfolio-grid">
+
+            <div class="portfolio-item">
+                <div class="portfolio-info">
+                    <h3>Project KAI</h3>
+                    <p>Sistem Informasi / Pemesanan Tiket KAI.</p>
+                    <a href="#proyekKAI" class="btn-sm">Lihat Detail</a>
+                </div>
+            </div>
+
+            <div id="proyekKAI" class="modal-container">
+                <div class="modal-content">
+                    <a href="#portfolio" class="close-btn">&times;</a>
+                    <h3>Detail: Project KAI</h3>
+                    <p>Proyek ini adalah aplikasi simulasi layanan KAI yang mencakup manajemen tiket atau jadwal
+                        perjalanan. Dikembangkan untuk mempermudah pengguna dalam memahami alur sistem transportasi
+                        kereta api.</p>
+
+                    <ul>
+                        <li><strong>Teknologi:</strong> HTML, CSS, JavaScript</li>
+                        <li><strong>Fitur Utama:</strong> Cek Jadwal, Input Data Penumpang.</li>
+                    </ul>
+
+                    <div style="margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px;">
+                        <p style="font-size: 0.9rem; margin-bottom: 10px; color: #666;">Akses Proyek:</p>
+                        <a href="https://drive.google.com/file/d/1CHYCEnByBefOVzWwqKcd8P9dhP_He5rG/view?usp=sharing"
+                            target="_blank" class="btn-download">
+                            <span>🔗</span> Lihat Dokumentasi Online
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <div class="portfolio-info">
+                    <h3>Portal Wilayah & Kode Pos</h3>
+                    <p>Pencarian data wilayah Indonesia lengkap.</p>
+                    <a href="#proyekWilayah" class="btn-sm">Lihat Detail</a>
+                </div>
+            </div>
+
+            <div id="proyekWilayah" class="modal-container">
+                <div class="modal-content">
+                    <a href="#portfolio" class="close-btn">&times;</a>
+                    <h3>Detail: Portal Wilayah & Kode Pos</h3>
+                    <p>Aplikasi web ini dirancang untuk memudahkan pengguna mencari informasi geografis di Indonesia.
+                        Fitur utamanya adalah sistem pencarian bertingkat untuk menemukan kode pos secara akurat.</p>
+
+                    <ul>
+                        <li><strong>Fitur Utama:</strong> Pencarian hirarkis (Provinsi &rarr; Kota/Kabupaten &rarr;
+                            Kelurahan).</li>
+                        <li><strong>Teknologi:</strong> HTML, CSS, JavaScript (Manipulasi DOM / API).</li>
+                        <li><strong>Tujuan:</strong> Membantu akurasi data pengiriman dan administrasi wilayah.</li>
+                    </ul>
+
+                    <div style="margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px;">
+                        <p style="font-size: 0.9rem; margin-bottom: 10px; color: #666;">Akses Proyek:</p>
+                        <a href="https://maize-bluebell-226.notion.site/Project-React-Daerah-Indonesia-320f35bc09c280b49627f80012007fbb?source=copy_link"
+                            target="_blank" class="btn-download">
+                            <span>🚀</span> Kunjungi Website
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="email" placeholder="Email Anda" required>
+                <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                <button type="submit" class="btn">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Portofolio Siswa RPL. Dibuat dengan semangat belajar.</p>
+    </footer>
+
+</body>
+
+</html>
